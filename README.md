@@ -37,7 +37,7 @@ Please read [SUPPORT.md](SUPPORT.md) for details on how to get support for this 
 ## Contributing
 
 We value your contributions! Please read
-[CONTRIBUTING.md](https://github.com/PaloAltoNetworks/.github/CONTRIBUTING.md)
+[CONTRIBUTING.md](CONTRIBUTING.md)
 for details on how to contribute, and the process for submitting pull requests
 to us. 
 
